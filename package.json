@@ -1,0 +1,22 @@
+{
+  "name": "adventofcode2025",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "solve": "./run-challenge.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.14.0"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
